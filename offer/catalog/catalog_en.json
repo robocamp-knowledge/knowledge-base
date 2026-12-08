@@ -1715,7 +1715,7 @@
     "Category": "course",
     "Slug_EN": "spike-essential-intermediate",
     "Description": "The course includes 25 structured lesson plans with step-by-step instructions for LEGO Education SPIKE Essential and programming in Word Blocks. Students progress from motor control and simple mechanisms to loops, events, sensors, variables, and conditional statements. The curriculum develops a stronger understanding of program logic and more independent problem-solving through building, movement, and experimentation.",
-    "Product_description_URL": null,
+    "Product_description_URL": "https://www.robocamp.eu/en/course-spike-essential-intermediate/",
     "Reference_Document_URL": "https://drive.google.com/file/d/1r9pagZiJAfz7gZ5KYXTyNvek2Vi7lb9U/view?usp=drive_link",
     "Reference_Document_Type:": "course_curriculum",
     "Reference_Video_URL": null,
@@ -1772,10 +1772,10 @@
           },
           "NoSub": {
             "_Price": {
-              "EN": null
+              "EN": 299.0
             },
             "_Link": {
-              "EN": null
+              "EN": "https://buy.stripe.com/aFa9ATf656gA3rmfWd1ck1c"
             }
           }
         },
@@ -1844,10 +1844,10 @@
           },
           "NoSub": {
             "_Price": {
-              "EN": null
+              "EN": 299.0
             },
             "_Link": {
-              "EN": null
+              "EN": "https://buy.stripe.com/aFa9ATf656gA3rmfWd1ck1c"
             }
           }
         }
@@ -1878,10 +1878,10 @@
         "_1Y": {
           "NoSub": {
             "_Price": {
-              "EN": null
+              "EN": 169.0
             },
             "_Link": {
-              "EN": null
+              "EN": "https://buy.stripe.com/6oUaEX8HH0Wg6DyeS91ck1g"
             }
           }
         },
