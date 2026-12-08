@@ -171,10 +171,10 @@
         "_2Y": {
           "NoSub": {
             "_Price": {
-              "PL": 1180.0
+              "PL": 980.0
             },
             "_Link": {
-              "PL": "https://buy.stripe.com/6oUbJ1ga90Wgd1WfWd1ck0W?locale=pl"
+              "PL": "https://buy.stripe.com/28E7sLcXX7kE8LG9xP1ck1d?locale=pl"
             }
           }
         }
@@ -733,7 +733,7 @@
     "Category": "Course",
     "Slug_EN": "spike-essential-intermediate",
     "Description": "Kurs obejmuje 25 uporządkowanych scenariuszy lekcji z instrukcjami krok po kroku do pracy z LEGO Education SPIKE Essential i programowania w Word Blocks. Uczniowie przechodzą od sterowania silnikami i prostych mechanizmów do pętli, zdarzeń, czujników, zmiennych oraz instrukcji warunkowych. Program rozwija umiejętność samodzielnego rozwiązywania problemów poprzez budowanie, ruch i eksperymentowanie.",
-    "Product_description_URL": null,
+    "Product_description_URL": "https://www.robocamp.pl/pl/course-spike-essential-intermediate/",
     "Reference_Document_URL": "https://drive.google.com/file/d/1frNdfrk0jpWo47KYkYQ5Cmn3IpqSEgLt/view?usp=drive_link",
     "Reference_Quote_Indicative_Total_Price_PL": null,
     "Reference_Document_Type": "course_curriculum.pdf",
@@ -1981,10 +1981,10 @@
         "_1Y": {
           "NoSub": {
             "_Price": {
-              "PL": 690.0
+              "PL": 590.0
             },
             "_Link": {
-              "PL": null
+              "PL": "https://buy.stripe.com/4gMeVdbTT5cwbXSaBT1ck1f?locale=pl"
             }
           }
         },
@@ -2166,7 +2166,7 @@
               "PL": 690.0
             },
             "_Link": {
-              "PL": null
+              "PL": "https://buy.stripe.com/6oU14n6zz8oIaTO39r1ck1b?locale=pl"
             }
           }
         },
